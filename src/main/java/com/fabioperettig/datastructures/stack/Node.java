@@ -1,7 +1,6 @@
 package com.fabioperettig.datastructures.stack;
 
 class Node {
-
     int data;
     Node next;
 
@@ -9,5 +8,4 @@ class Node {
         this.data = data;
         this.next = null;
     }
-
 }

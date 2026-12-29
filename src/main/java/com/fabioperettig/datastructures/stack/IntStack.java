@@ -28,8 +28,8 @@ public class IntStack {
 
         int removed = top.data;
         top = top.next;
-
         size --;
+
         return removed;
     }
 
